@@ -12,3 +12,11 @@ python src/elasticity_ols.py
 ```
 
 *Disclaimer: 100% synthetic dataset for academic portfolio demonstration.*
+
+## Visual Output & Verification (ECON 1P91 / STAT 1P98 / ITIS 1P97 Multi-Factor Demand & MR=MC Pricing Engine)
+![Chart](elasticity_curve.png)
+
+```bash
+pip install numpy scipy matplotlib pytest
+pytest -v
+```
